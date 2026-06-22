@@ -1,0 +1,38 @@
+name: Validate repository
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate required files
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(
+            README.md
+            ROADMAP-60-DIAS.md
+            docs/01-visao-geral.md
+            docs/12-glossario.md
+            scripts/windows/01-coletar-eventos-login.ps1
+            scripts/windows/06-coletar-info-sistema.ps1
+            scripts/linux/01-coletar-info-sistema.sh
+            scripts/linux/05-gerar-log-educativo.sh
+            reports/modelo-relatorio-incidente.md
+            portfolio/roteiro-entrevista.md
+          )
+          for file in "${files[@]}"; do
+            test -f "$file" || { echo "Arquivo ausente: $file"; exit 1; }
+          done
+
+      - name: Validate script names only
+        shell: bash
+        run: |
+          set -euo pipefail
+          find scripts -type f | sort

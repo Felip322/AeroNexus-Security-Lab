@@ -1,0 +1,7 @@
+username,nome,departamento,cargo,grupo_sugerido,status
+joao.silva,Joao Silva,Engenharia,Engenheiro de Sistemas,GRP_ENGENHARIA,ativo
+maria.santos,Maria Santos,SOC,Analista SOC Junior,GRP_SOC,ativo
+tecnico.manutencao,Tecnico Manutencao,Manutencao,Tecnico de Suporte,GRP_MANUTENCAO,ativo
+operador.soc,Operador SOC,SOC,Operador de Monitoramento,GRP_SOC,ativo
+admin.lab,Administrador Lab,TI,Administrador de Laboratorio,GRP_ADMINISTRADORES_LAB,restrito
+

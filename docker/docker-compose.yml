@@ -1,0 +1,6 @@
+services:
+  wazuh-notes:
+    image: alpine:3.20
+    container_name: aeronexus-wazuh-notes
+    command: ["sh", "-c", "echo 'Use docker/wazuh-notes.md para instalar o Wazuh oficial.' && sleep 3600"]
+
