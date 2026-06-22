@@ -1,6 +1,6 @@
 # Roadmap de 60 dias
 
-Plano de estudo pratico para transformar o laboratorio em portfolio.
+Plano de estudo pratico para evoluir o laboratorio.
 
 | Semana | Tema | O que estudar | O que praticar | Exercicio obrigatorio | Evidencia | Entrega no GitHub |
 |---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Plano de estudo pratico para transformar o laboratorio em portfolio.
 | 5 | PowerShell e Bash | coleta, filtros, exportacao | melhorar scripts defensivos | exportar CSV/TXT | outputs dos scripts | commit com scripts comentados |
 | 6 | Wazuh e SIEM | agentes, alertas, dashboards | subir Wazuh ou estudar alternativa | conectar um agente | print do agente | `docker/wazuh-notes.md` atualizado |
 | 7 | Incident Response | severidade, evidencias, timeline | preencher playbooks | investigar simulacao | relatorio preenchido | `reports/exemplo-*` |
-| 8 | Portfolio e entrevista | storytelling tecnico | revisar README e LinkedIn | gravar explicacao curta | checklist completo | `portfolio/checklist-github.md` |
+| 8 | Revisao final | documentacao tecnica | revisar README, relatorios e evidencias | concluir uma simulacao completa | checklist completo | README e relatorios atualizados |
 
 ## Rotina semanal
 
@@ -23,5 +23,4 @@ Plano de estudo pratico para transformar o laboratorio em portfolio.
 
 ## Resultado esperado
 
-Ao final dos 60 dias, o repositorio deve mostrar progresso real: documentacao, scripts, evidencias, simulacoes, relatorios e explicacao profissional do que foi aprendido.
-
+Ao final dos 60 dias, o repositorio deve mostrar progresso real: documentacao, scripts, evidencias, simulacoes, relatorios e melhorias tecnicas.

@@ -4,7 +4,7 @@
 ![Foco](https://img.shields.io/badge/foco-Blue%20Team%20%7C%20SOC-green)
 ![Seguro](https://img.shields.io/badge/lab-local%20e%20educativo-lightgrey)
 
-Laboratorio profissional de ciberseguranca para iniciantes, criado como portfolio pratico para vagas de Estagio em Seguranca da Informacao, SOC Trainee, Analista SOC Junior e Analista de Seguranca Junior.
+Laboratorio profissional de ciberseguranca para iniciantes, criado para estudo pratico de Blue Team, SOC, Windows Server, Active Directory e resposta a incidentes.
 
 O projeto simula a empresa ficticia **AeroNexus Systems**, uma organizacao de tecnologia aeronautica com ambiente corporativo controlado. Todo o conteudo e local, educativo e defensivo: nao ha malware, exploracao real, brute force real ou atividade contra terceiros.
 
@@ -64,7 +64,6 @@ flowchart LR
 | `scripts/linux/` | scripts Bash defensivos |
 | `simulations/` | exercicios seguros para treino SOC |
 | `reports/` | modelos e exemplos de relatorio |
-| `portfolio/` | textos para curriculo, LinkedIn e entrevista |
 
 ## Como executar
 
@@ -112,14 +111,6 @@ Inclua prints proprios em uma pasta local `evidencias/` ou em issues do GitHub:
 | Wazuh | alerta, agente conectado ou consulta de logs |
 | Relatorio | incidente preenchido com linha do tempo |
 
-## Como usar no curriculo
-
-Use o texto pronto em `portfolio/descricao-para-curriculo.md`. O foco deve ser demonstrar pratica defensiva, documentacao, investigacao, scripts seguros e conhecimento de ambiente corporativo.
-
-## Como explicar em entrevista
-
-Use `portfolio/roteiro-entrevista.md`. Explique o laboratorio como um ambiente controlado onde voce pratica triagem SOC, coleta de evidencias, analise de eventos Windows, conceitos de Active Directory e resposta a incidentes.
-
 ## Proximos passos
 
 - Adicionar prints reais do ambiente.
@@ -127,4 +118,3 @@ Use `portfolio/roteiro-entrevista.md`. Explique o laboratorio como um ambiente c
 - Publicar relatorios preenchidos.
 - Expandir consultas no Wazuh.
 - Adicionar diagrama da rede com IPs ficticios.
-

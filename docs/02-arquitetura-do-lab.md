@@ -12,7 +12,7 @@ flowchart TB
     WS --> SIEM
     LX --> SIEM
     Analyst[Analista] --> SIEM
-    Analyst --> GitHub[GitHub Portfolio]
+    Analyst --> GitHub[GitHub Docs]
 ```
 
 ## Componentes
@@ -23,7 +23,7 @@ flowchart TB
 | Active Directory | identidade, grupos, OUs e politicas |
 | Linux Host | pratica de comandos, servicos e logs |
 | Wazuh | centralizacao e analise de alertas |
-| GitHub | documentacao, relatorios e portfolio |
+| GitHub | documentacao, relatorios e historico do laboratorio |
 
 ## Rede sugerida
 
@@ -33,4 +33,3 @@ flowchart TB
 | `win10-soc01` | `10.10.10.20` | Estacao SOC |
 | `linux-log01` | `10.10.10.30` | Host Linux |
 | `wazuh01` | `10.10.10.40` | SIEM |
-

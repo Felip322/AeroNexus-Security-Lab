@@ -25,7 +25,7 @@ jobs:
             scripts/linux/01-coletar-info-sistema.sh
             scripts/linux/05-gerar-log-educativo.sh
             reports/modelo-relatorio-incidente.md
-            portfolio/roteiro-entrevista.md
+            labs/incident-response/README.md
           )
           for file in "${files[@]}"; do
             test -f "$file" || { echo "Arquivo ausente: $file"; exit 1; }

@@ -13,7 +13,6 @@ SIEM e uma plataforma que centraliza, correlaciona e ajuda a analisar logs de se
 | Investigacao | busca por usuario, host ou evento |
 | Evidencia | print do alerta e horario |
 
-## Uso no portfolio
+## Uso na documentacao
 
 Mostre que voce entende o fluxo: log gerado, log coletado, alerta analisado, evidencia salva e relatorio escrito.
-
